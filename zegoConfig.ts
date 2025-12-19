@@ -1,0 +1,2 @@
+export const ZEGO_APP_ID = 2042583271;
+export const ZEGO_APP_SIGN = '5722db3adcdebbd1113bd87997e5c203c6141e9a696b3347000d7c3f178137de'
